@@ -1,0 +1,20 @@
+[build-system]
+requires = ["flit_core>=3.12,<5"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "sklearn-selective-forest"
+description = "Random forests for scikit-learn that keep only trees with the features you require"
+readme = "README.md"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+authors = [{ name = "SelectiveForest contributors" }]
+requires-python = ">=3.9"
+dependencies = ["scikit-learn>=1.2"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+test = ["pandas", "pytest"]
+
+[tool.flit.module]
+name = "selective_forest"
